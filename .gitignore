@@ -1,0 +1,19 @@
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Local environment files
+.env
+.env.*
+
+# Build/report outputs
+dist/
+build/
+out/
+*.pdf
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
